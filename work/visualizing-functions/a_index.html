@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Function of Color · Carina Mata</title>
+<meta name="description" content="Three standard function diagrams redesigned with consistent color encoding so the visuals do instructional work.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Function of Color">
+<meta property="og:description" content="Three standard function diagrams redesigned with consistent color encoding so the visuals do instructional work.">
+<meta property="og:url" content="https://www.carinamc.com/work/visualizing-functions/">
+<meta property="og:image" content="https://www.carinamc.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=JetBrains+Mono:wght@400;500&family=Karla:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../../assets/site.css">
+<style>
+  /* Case study styles, kept in the page so it works with any version of site.css */
+  .crumb { font-family: var(--mono); font-size: 0.82rem; }
+  .crumb a { text-decoration: none; color: var(--accent); }
+  .prose { display: flex; flex-direction: column; gap: 0.9rem; color: var(--body); max-width: 44rem; }
+  .prose ul, .prose ol { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.55rem; }
+  .prose h3 { font-family: var(--display); font-weight: 600; font-size: 1.3rem; color: var(--ink); }
+  .insight { border-left: 4px solid var(--accent); background: var(--placeholder); padding: 0.9rem 1.1rem; color: var(--ink); }
+  .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .tags span { font-family: var(--mono); font-size: 0.78rem; border: 1.5px solid var(--ink); background: var(--paper); padding: 0.25rem 0.6rem; }
+  /* Slide viewer: works without script (all slides stacked); script turns it into prev/next */
+  .viewer { display: flex; flex-direction: column; gap: 0.75rem; }
+  .viewer-stage { border: 1.5px solid var(--ink); background: var(--paper); display: grid; place-items: center; min-height: 12rem; }
+  .viewer-stage img { display: block; max-width: 100%; max-height: 70vh; width: auto; height: auto; margin: 0 auto; }
+  .viewer.js .viewer-stage img:not(.on) { display: none; }
+  .viewer-controls { display: none; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+  .viewer.js .viewer-controls { display: flex; }
+  .viewer-controls button { font: inherit; font-family: var(--mono); font-size: 0.85rem; background: var(--paper); color: var(--ink); border: 1.5px solid var(--ink); padding: 0.4rem 0.85rem; cursor: pointer; }
+  .viewer-controls button:disabled { opacity: 0.4; cursor: default; }
+  .viewer-controls button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .viewer-count { font-family: var(--mono); font-size: 0.85rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .viewer-caption { font-family: var(--mono); font-size: 0.78rem; color: var(--muted); }
+  .viewer-label { font-size: 0.95rem; color: var(--body); }
+</style>
+</head>
+<body class="track-design">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../">Carina Mata</a>
+    <nav class="nav" aria-label="Main">
+      <a href="../../analytics/">analytics</a>
+      <a href="../../design/" aria-current="page">design</a>
+      <a href="../../background/">background</a>
+      <a class="btn-resume" href="../../resumes/carina-mata-design.pdf">resume.pdf ↓</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+  <section class="hero">
+    <p class="crumb"><a href="../../design/">← instructional design</a></p>
+    <span class="label">portfolio · math representation design</span>
+    <h1>The function of <span class="hl">color.</span></h1>
+    <p class="lede">Most introductions to functions reuse the same diagrams with the same visual logic, or none at all. Each example below pairs a standard diagram with a revision that does more instructional work.</p>
+    <div class="tags" aria-label="Topics"><span>math education</span><span>editorial</span><span>representation design</span></div>
+  </section>
+
+  <section aria-labelledby="problem">
+    <div class="paper">
+      <div class="prose">
+        <h2 id="problem" class="label">the problem</h2>
+        <p>Standard introductions to functions offer several representations (machine, map, arrow notation), but the diagrams are often undifferentiated: they look alike and carry no visual logic of their own.</p>
+        <p class="insight">These representations exist as <strong>illustration</strong>. The goal here is to make them work as <strong>instruction</strong> too, so every visual decision carries meaning and reduces the load on the reader.</p>
+        <p>Accessible design choices matter most to learners with processing differences. When color, layout and notation are used consistently and intentionally, the visual structure of the page does part of the cognitive work. The benefit generalizes: what reduces friction for a student with ADHD tends to improve clarity for every student.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="principles">
+    <div class="paper">
+      <div class="prose">
+        <h2 id="principles" class="label">design principles</h2>
+        <ul>
+          <li><strong>Use color consistently and intentionally.</strong> Blue for the input and domain, green for the output and range, applied across the corresponding prose, diagrams and notation.</li>
+          <li><strong>Every representation should earn its place.</strong> If different views of the same concept are presented, each one should add something the others don't.</li>
+          <li><strong>Reduce cognitive load at first contact.</strong> Titles, labels and captions should orient the reader before asking them to process content.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ex-machine">
+    <div class="section-head"><h2 class="label">example 1 of 3</h2></div>
+    <div class="paper raised">
+      <div class="prose">
+        <h3 id="ex-machine">The machine diagram</h3>
+        <p>The Wikimedia diagram is a standard textbook treatment of a function: a machine labeled <em>f</em>, with a labeled input and output.</p>
+        <p>The revised diagram keeps the machine and applies consistent color: blue for domain and input, green for range and output. Each input is a blue ball dropping into the machine; each output is a green ball rolling out. It tells the same story as the original and adds the domain and range, giving the learner a stronger visual cue system.</p>
+      </div>
+      <div style="margin-top:1.25rem">
+      <div class="viewer" tabindex="0" aria-label="The machine diagram slides">
+        <div class="viewer-stage">
+          <img src="slides/wikimedia_function_machine.png" alt="Standard function machine diagram from Wikimedia Commons" data-label="Before: standard diagram" class="on">
+          <img src="slides/cm_function_machine.webp" alt="Revised machine diagram with blue inputs and green outputs" data-label="After: color-coded revision">
+        </div>
+        <div class="viewer-controls">
+          <button type="button" data-dir="-1">← Prev</button>
+          <span class="viewer-label"></span>
+          <span class="viewer-count">1 / 2</span>
+          <button type="button" data-dir="1">Next →</button>
+        </div>
+        <p class="viewer-caption">Source (before): Wvbailey, public domain, via Wikimedia Commons</p>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ex-map">
+    <div class="section-head"><h2 class="label">example 2 of 3</h2></div>
+    <div class="paper raised">
+      <div class="prose">
+        <h3 id="ex-map">The map diagram</h3>
+        <p>The Wikimedia diagram shows a function as a mapping between sets: elements of a domain mapped to elements of a range, with arrows for the correspondence.</p>
+        <p>The revision applies the same color encoding: blue for the domain and its elements, green for the range and its elements. Each element of the domain maps to exactly one element of the range. Later lessons on relations versus functions, surjectivity and bijectivity should keep these conventions so the visual language stays consistent.</p>
+      </div>
+      <div style="margin-top:1.25rem">
+      <div class="viewer" tabindex="0" aria-label="The map diagram slides">
+        <div class="viewer-stage">
+          <img src="slides/wikimedia_function_map.png" alt="Standard function mapping diagram from Wikimedia Commons" data-label="Before: standard diagram" class="on">
+          <img src="slides/cm_function_map.webp" alt="Revised mapping diagram with a blue domain and green range" data-label="After: color-coded revision">
+        </div>
+        <div class="viewer-controls">
+          <button type="button" data-dir="-1">← Prev</button>
+          <span class="viewer-label"></span>
+          <span class="viewer-count">1 / 2</span>
+          <button type="button" data-dir="1">Next →</button>
+        </div>
+        <p class="viewer-caption">Source (before): Musical Inquisit, CC BY-SA 4.0, via Wikimedia Commons</p>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ex-composition">
+    <div class="section-head"><h2 class="label">example 3 of 3</h2></div>
+    <div class="paper raised">
+      <div class="prose">
+        <h3 id="ex-composition">Function composition</h3>
+        <p>The Wikimedia diagram labels two machines with intermediate computed values to show how a composed function is calculated. The machine metaphor is present, but it isn't doing instructional work.</p>
+        <p>The revision replaces the machines with horizontal arrow notation that mirrors how mathematicians write composition. Most importantly, the intermediate value has to read as both the output of <em>f</em> and the input to <em>g</em>, so a dashed diagonal connector makes that handoff visible. The diagram appears twice: once in general form with variables, and once with concrete values computed step by step, so the learner sees the same structure at two levels of abstraction.</p>
+        <p class="insight">The goal isn't prettier diagrams. It's a visual structure that does the same work as the mathematical structure, so a student can see the composition happening instead of only reading the notation.</p>
+      </div>
+      <div style="margin-top:1.25rem">
+      <div class="viewer" tabindex="0" aria-label="Function composition slides">
+        <div class="viewer-stage">
+          <img src="slides/wikimedia_function_composition.png" alt="Standard function composition diagram from Wikimedia Commons" data-label="Before: standard diagram" class="on">
+          <img src="slides/cm_function_composition_part_1.webp" alt="Revised composition diagram in general form with arrow notation" data-label="After: general form">
+          <img src="slides/cm_function_composition_part_2.webp" alt="Revised composition diagram with computed values" data-label="After: with values">
+        </div>
+        <div class="viewer-controls">
+          <button type="button" data-dir="-1">← Prev</button>
+          <span class="viewer-label"></span>
+          <span class="viewer-count">1 / 3</span>
+          <button type="button" data-dir="1">Next →</button>
+        </div>
+        <p class="viewer-caption">Source (before): Wvbailey, public domain, via Wikimedia Commons</p>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="talk">
+    <div class="closing">
+      <div>
+        <span class="label">next step</span>
+        <h2 id="talk">Let's build something learners can use.</h2>
+        <p>Open to instructional design, curriculum development, training and content roles. I can share more samples tailored to your team.</p>
+      </div>
+      <div class="actions">
+        <a class="btn" href="../../resumes/carina-mata-design.pdf">Download resume (PDF)</a>
+        <a class="btn ghost" href="mailto:carinamata17@gmail.com">carinamata17@gmail.com</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Carina Mata · I also teach math at <a href="https://convergentmath.com">Convergent Math</a></span>
+    <a href="../../design/">← back to instructional design</a>
+  </div>
+</footer>
+<script>
+// Slide viewer for case study pages. Each .viewer holds a .viewer-stage of <img>s.
+// Without this script every slide shows, stacked. With it: prev/next, counter, arrow keys.
+document.querySelectorAll('.viewer').forEach(function (viewer) {
+  var imgs = viewer.querySelectorAll('.viewer-stage img');
+  if (imgs.length < 2) return;
+  var prev = viewer.querySelector('[data-dir="-1"]');
+  var next = viewer.querySelector('[data-dir="1"]');
+  var count = viewer.querySelector('.viewer-count');
+  var label = viewer.querySelector('.viewer-label');
+  var full = viewer.querySelector('.viewer-full');
+  var i = 0;
+  function show(n) {
+    imgs[i].classList.remove('on');
+    i = Math.max(0, Math.min(imgs.length - 1, n));
+    imgs[i].classList.add('on');
+    count.textContent = (i + 1) + ' / ' + imgs.length;
+    if (label) label.textContent = imgs[i].dataset.label || '';
+    if (full) full.href = imgs[i].getAttribute('src');
+    prev.disabled = i === 0;
+    next.disabled = i === imgs.length - 1;
+  }
+  prev.addEventListener('click', function () { show(i - 1); });
+  next.addEventListener('click', function () { show(i + 1); });
+  viewer.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') show(i - 1);
+    if (e.key === 'ArrowRight') show(i + 1);
+  });
+  viewer.classList.add('js');
+  show(0);
+});
+</script>
+</body>
+</html>
